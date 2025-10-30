@@ -1,0 +1,20 @@
+{
+  "name": "node-vitest-prisma-express",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "prisma": "^5.20.0",
+    "@prisma/client": "^5.20.0"
+  },
+  "devDependencies": {
+    "vitest": "^2.0.0",
+    "supertest": "^7.0.0"
+  }
+}
